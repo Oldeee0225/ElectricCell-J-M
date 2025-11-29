@@ -1,0 +1,621 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5401C9922E0C4D6B001C0A1A /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 5401C9912E0C4D6B001C0A1A /* Lottie */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5401C9142E0C3A0D001C0A1A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5401C8FC2E0C3A0B001C0A1A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5401C9032E0C3A0B001C0A1A;
+			remoteInfo = "ElectricCell J&M";
+		};
+		5401C91E2E0C3A0D001C0A1A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5401C8FC2E0C3A0B001C0A1A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5401C9032E0C3A0B001C0A1A;
+			remoteInfo = "ElectricCell J&M";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5401C9042E0C3A0B001C0A1A /* ElectricCell J&M.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ElectricCell J&M.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5401C9132E0C3A0D001C0A1A /* ElectricCell J&MTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ElectricCell J&MTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5401C91D2E0C3A0D001C0A1A /* ElectricCell J&MUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ElectricCell J&MUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5401C94C2E0C44D3001C0A1A /* Exceptions for "ElectricCell J&M" folder in "ElectricCell J&MUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Historial de ventas/DetallesVentasDelDia.swift",
+				"Historial de ventas/HistorialdeVentas.swift",
+				"Historial de ventas/PasswordVerificationView.swift",
+				"Historial de ventas/VentasdelDia.swift",
+			);
+			target = 5401C91C2E0C3A0D001C0A1A /* ElectricCell J&MUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5401C9062E0C3A0B001C0A1A /* ElectricCell J&M */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5401C94C2E0C44D3001C0A1A /* Exceptions for "ElectricCell J&M" folder in "ElectricCell J&MUITests" target */,
+			);
+			path = "ElectricCell J&M";
+			sourceTree = "<group>";
+		};
+		5401C9162E0C3A0D001C0A1A /* ElectricCell J&MTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "ElectricCell J&MTests";
+			sourceTree = "<group>";
+		};
+		5401C9202E0C3A0D001C0A1A /* ElectricCell J&MUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "ElectricCell J&MUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5401C9012E0C3A0B001C0A1A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5401C9922E0C4D6B001C0A1A /* Lottie in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5401C9102E0C3A0D001C0A1A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5401C91A2E0C3A0D001C0A1A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5401C8FB2E0C3A0B001C0A1A = {
+			isa = PBXGroup;
+			children = (
+				5401C9062E0C3A0B001C0A1A /* ElectricCell J&M */,
+				5401C9162E0C3A0D001C0A1A /* ElectricCell J&MTests */,
+				5401C9202E0C3A0D001C0A1A /* ElectricCell J&MUITests */,
+				5401C9902E0C4D6B001C0A1A /* Frameworks */,
+				5401C9052E0C3A0B001C0A1A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5401C9052E0C3A0B001C0A1A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5401C9042E0C3A0B001C0A1A /* ElectricCell J&M.app */,
+				5401C9132E0C3A0D001C0A1A /* ElectricCell J&MTests.xctest */,
+				5401C91D2E0C3A0D001C0A1A /* ElectricCell J&MUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5401C9902E0C4D6B001C0A1A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5401C9032E0C3A0B001C0A1A /* ElectricCell J&M */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5401C9272E0C3A0D001C0A1A /* Build configuration list for PBXNativeTarget "ElectricCell J&M" */;
+			buildPhases = (
+				5401C9002E0C3A0B001C0A1A /* Sources */,
+				5401C9012E0C3A0B001C0A1A /* Frameworks */,
+				5401C9022E0C3A0B001C0A1A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5401C9062E0C3A0B001C0A1A /* ElectricCell J&M */,
+			);
+			name = "ElectricCell J&M";
+			packageProductDependencies = (
+				5401C9912E0C4D6B001C0A1A /* Lottie */,
+			);
+			productName = "ElectricCell J&M";
+			productReference = 5401C9042E0C3A0B001C0A1A /* ElectricCell J&M.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5401C9122E0C3A0D001C0A1A /* ElectricCell J&MTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5401C92A2E0C3A0D001C0A1A /* Build configuration list for PBXNativeTarget "ElectricCell J&MTests" */;
+			buildPhases = (
+				5401C90F2E0C3A0D001C0A1A /* Sources */,
+				5401C9102E0C3A0D001C0A1A /* Frameworks */,
+				5401C9112E0C3A0D001C0A1A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5401C9152E0C3A0D001C0A1A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5401C9162E0C3A0D001C0A1A /* ElectricCell J&MTests */,
+			);
+			name = "ElectricCell J&MTests";
+			packageProductDependencies = (
+			);
+			productName = "ElectricCell J&MTests";
+			productReference = 5401C9132E0C3A0D001C0A1A /* ElectricCell J&MTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5401C91C2E0C3A0D001C0A1A /* ElectricCell J&MUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5401C92D2E0C3A0D001C0A1A /* Build configuration list for PBXNativeTarget "ElectricCell J&MUITests" */;
+			buildPhases = (
+				5401C9192E0C3A0D001C0A1A /* Sources */,
+				5401C91A2E0C3A0D001C0A1A /* Frameworks */,
+				5401C91B2E0C3A0D001C0A1A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5401C91F2E0C3A0D001C0A1A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5401C9202E0C3A0D001C0A1A /* ElectricCell J&MUITests */,
+			);
+			name = "ElectricCell J&MUITests";
+			packageProductDependencies = (
+			);
+			productName = "ElectricCell J&MUITests";
+			productReference = 5401C91D2E0C3A0D001C0A1A /* ElectricCell J&MUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5401C8FC2E0C3A0B001C0A1A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					5401C9032E0C3A0B001C0A1A = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					5401C9122E0C3A0D001C0A1A = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 5401C9032E0C3A0B001C0A1A;
+					};
+					5401C91C2E0C3A0D001C0A1A = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 5401C9032E0C3A0B001C0A1A;
+					};
+				};
+			};
+			buildConfigurationList = 5401C8FF2E0C3A0B001C0A1A /* Build configuration list for PBXProject "ElectricCell J&M" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5401C8FB2E0C3A0B001C0A1A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5401C98F2E0C4C77001C0A1A /* XCRemoteSwiftPackageReference "lottie-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5401C9052E0C3A0B001C0A1A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5401C9032E0C3A0B001C0A1A /* ElectricCell J&M */,
+				5401C9122E0C3A0D001C0A1A /* ElectricCell J&MTests */,
+				5401C91C2E0C3A0D001C0A1A /* ElectricCell J&MUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5401C9022E0C3A0B001C0A1A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5401C9112E0C3A0D001C0A1A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5401C91B2E0C3A0D001C0A1A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5401C9002E0C3A0B001C0A1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5401C90F2E0C3A0D001C0A1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5401C9192E0C3A0D001C0A1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5401C9152E0C3A0D001C0A1A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5401C9032E0C3A0B001C0A1A /* ElectricCell J&M */;
+			targetProxy = 5401C9142E0C3A0D001C0A1A /* PBXContainerItemProxy */;
+		};
+		5401C91F2E0C3A0D001C0A1A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5401C9032E0C3A0B001C0A1A /* ElectricCell J&M */;
+			targetProxy = 5401C91E2E0C3A0D001C0A1A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5401C9252E0C3A0D001C0A1A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = HU5YT449D3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5401C9262E0C3A0D001C0A1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = HU5YT449D3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5401C9282E0C3A0D001C0A1A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = HU5YT449D3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "TechNest.ElectricCell-J-M";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5401C9292E0C3A0D001C0A1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = HU5YT449D3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "TechNest.ElectricCell-J-M";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5401C92B2E0C3A0D001C0A1A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HU5YT449D3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "TechNest.ElectricCell-J-MTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ElectricCell J&M.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ElectricCell J&M";
+			};
+			name = Debug;
+		};
+		5401C92C2E0C3A0D001C0A1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HU5YT449D3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "TechNest.ElectricCell-J-MTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ElectricCell J&M.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ElectricCell J&M";
+			};
+			name = Release;
+		};
+		5401C92E2E0C3A0D001C0A1A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HU5YT449D3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "TechNest.ElectricCell-J-MUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "ElectricCell J&M";
+			};
+			name = Debug;
+		};
+		5401C92F2E0C3A0D001C0A1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HU5YT449D3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "TechNest.ElectricCell-J-MUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "ElectricCell J&M";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5401C8FF2E0C3A0B001C0A1A /* Build configuration list for PBXProject "ElectricCell J&M" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5401C9252E0C3A0D001C0A1A /* Debug */,
+				5401C9262E0C3A0D001C0A1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5401C9272E0C3A0D001C0A1A /* Build configuration list for PBXNativeTarget "ElectricCell J&M" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5401C9282E0C3A0D001C0A1A /* Debug */,
+				5401C9292E0C3A0D001C0A1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5401C92A2E0C3A0D001C0A1A /* Build configuration list for PBXNativeTarget "ElectricCell J&MTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5401C92B2E0C3A0D001C0A1A /* Debug */,
+				5401C92C2E0C3A0D001C0A1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5401C92D2E0C3A0D001C0A1A /* Build configuration list for PBXNativeTarget "ElectricCell J&MUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5401C92E2E0C3A0D001C0A1A /* Debug */,
+				5401C92F2E0C3A0D001C0A1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5401C98F2E0C4C77001C0A1A /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.5.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5401C9912E0C4D6B001C0A1A /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5401C98F2E0C4C77001C0A1A /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5401C8FC2E0C3A0B001C0A1A /* Project object */;
+}
